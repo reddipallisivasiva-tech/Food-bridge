@@ -1,2 +1,2 @@
-# Food-bridge
-connecting surplus food donors with nearby NGOs
+# FOOD_BRIDGE
+reduce the food waste and help the needy people.

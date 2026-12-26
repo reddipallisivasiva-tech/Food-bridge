@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FoodBridge - Reduce Food Waste, Help the Needy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <!-- Leaflet for in-app location picker -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="script.js" defer></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <span class="brand">
+      <span class="brand-emoji">🍽️</span> Food<span class="brand-accent">Bridge</span> <span class="brand-emoji">🌉</span>
+    </span>
+    <div class="tagline">Connecting Surplus to Service</div>
+  </header>
+  <div class="container">
+    <nav class="sidebar" id="sidebar"></nav>
+    <main class="main" id="main"></main>
+  </div>
+  <button class="theme-fab" id="themeToggle" type="button" aria-label="Toggle dark mode">🌙</button>
+
+  <!-- Map picker modal (hidden by default) -->
+  <div id="mapPickerModal" class="map-picker-modal" style="display:none;">
+    <div class="map-picker-card">
+      <h3>Select Location</h3>
+      <div id="mapPicker" style="height:320px;border-radius:12px;overflow:hidden;margin-bottom:10px;"></div>
+      <div style="display:flex;gap:8px;justify-content:flex-end;">
+        <button id="mapPickerCancel" class="btn-outline">Cancel</button>
+        <button id="mapPickerSelect">Select</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
